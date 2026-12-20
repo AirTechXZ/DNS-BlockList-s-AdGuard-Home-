@@ -137,6 +137,7 @@
 ||aefd.nelreports.net^
 ||*.xtracloud.net^
 ||xtracloud.net^
+||*.weplananalytics.com^
 #
 #...⇊..blocks possible location sent to tech...⇊
 ||userlocation.googleapis.com^
